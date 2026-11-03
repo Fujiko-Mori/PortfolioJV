@@ -23,4 +23,4 @@ comments: false
 ---
 
 Wow so secret, you found a secret place GG ! <br>
-Here some things outside  of game making
+Here some things outside  of game making.
