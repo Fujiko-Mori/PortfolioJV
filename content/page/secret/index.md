@@ -16,6 +16,11 @@ links:
     website: https://www.youtube.com/watch?v=suNmAyPe9dY
     image: fightcade.jpg
 
+  - title: Corehalla
+    description: My obscure past as a brawlhalla player
+    website: https://corehalla.com/stats/player/13422333
+    image: brawlhalla_logo.png
+
     
 
 
